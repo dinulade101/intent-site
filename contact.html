@@ -24,13 +24,30 @@
     </nav>
   </header>
 
-  <main class="center">
-    <p>Questions, feedback, or need help with the app?</p>
-    <p>Email <a href="mailto:dinulasd@gmail.com">dinulasd@gmail.com</a> and we'll get back to you as soon as we can.</p>
+  <main>
+    <p class="center">Questions, feedback, or need help with the app?<br>Send a message and we'll get back to you as soon as we can.</p>
+
+    <form action="https://formsubmit.co/dinulasd@gmail.com" method="POST" class="contact-form">
+      <input type="hidden" name="_subject" value="Intent app — new message">
+      <input type="hidden" name="_next" value="https://dinuladesilva.com/intent-site/thanks.html">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required autocomplete="name">
+
+      <label for="email">Your email</label>
+      <input type="email" id="email" name="email" required autocomplete="email">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
 
     <hr class="divider">
 
-    <p class="muted">Intent is made by a small independent team.<br>Every message is read by a person.</p>
+    <p class="muted center">Intent is made by a small independent team.<br>Every message is read by a person.</p>
   </main>
 
   <footer>

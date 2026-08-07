@@ -133,3 +133,58 @@ footer a {
 .center {
   text-align: center;
 }
+
+.contact-form {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  color: var(--river);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.35rem;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--stone);
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid var(--current);
+  border-radius: 6px;
+  padding: 0.65rem 0.85rem;
+  margin-bottom: 1.25rem;
+  transition: border-color 0.4s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--river);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  font-family: inherit;
+  font-size: 0.95rem;
+  letter-spacing: 0.12em;
+  color: var(--paper);
+  background: var(--river);
+  border: none;
+  border-radius: 999px;
+  padding: 0.75rem 2.75rem;
+  margin: 0.5rem auto 0;
+  cursor: pointer;
+  transition: opacity 0.4s ease;
+}
+
+.contact-form button:hover {
+  opacity: 0.85;
+}
